@@ -1,5 +1,5 @@
 Welcome to the brie wiki!
 
-## QUICK MEMO
+## Index
 
-npm -g outdated --json
+- [[Quick Memo]]
